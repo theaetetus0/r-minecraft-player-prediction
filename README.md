@@ -55,7 +55,7 @@ Player emails are hashed, so the data doesn't identify anyone.
 ## Running the notebook
 
 ```r
-install.packages(c("tidyverse", "tidymodels", "infer", "repr", "GGally", "ISLR"))
+install.packages(c("tidyverse", "tidymodels", "repr"))
 ```
 
 Open `minecraft_research_server.ipynb` in Jupyter with an R kernel and run the
