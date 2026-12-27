@@ -60,7 +60,8 @@ install.packages(c("tidyverse", "tidymodels", "repr"))
 
 Open `minecraft_research_server.ipynb` in Jupyter with an R kernel and run the
 cells from top to bottom. The random seed is fixed (`set.seed(2025)`), so you
-get the same results every time.
+get the same results every time with the same versions of R and its packages.
+Other versions may give slightly different numbers.
 
 ## Limitations and next steps
 
